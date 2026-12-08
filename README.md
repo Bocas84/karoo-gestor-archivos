@@ -14,9 +14,12 @@ Solo se necesita **una vez**: cuando la app ya tiene el permiso de la carpeta, s
 
 1. En el móvil, abre el enlace de descarga de arriba.
 2. Pulsa **Compartir** y elige la app **Hammerhead Companion**. El Karoo lo instala solo.
-3. Abre BocasMTB en el Karoo y pulsa instalar el mapa.
-4. Cuando salga el gestor de archivos, entra en la carpeta **offline** → **maps** y pulsa
-   **Usar esta carpeta** → **Permitir**.
+3. Abre BocasMTB en el Karoo. Si te lo pide, pulsa **Dar permiso de archivos**, activa
+   **Dar acceso para gestionar todos los archivos** y vuelve atrás.
+4. Pulsa instalar el mapa → **Continuar**.
+5. Se abre el gestor de archivos en la carpeta principal del Karoo (pone «No se puede usar esta
+   carpeta»; es normal). Baja hasta la carpeta **offline** y entra; dentro, entra en **maps**.
+6. Pulsa **Usar esta carpeta** → **Permitir**.
 
 Listo. A partir de ahí la app recuerda el permiso.
 
